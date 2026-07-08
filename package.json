@@ -1,0 +1,14 @@
+{
+  "name": "pi-budget-governor",
+  "version": "0.1.0",
+  "description": "Token-budget governor for the pi coding agent: atomic admission control, live budget visibility, and a right of appeal, at Meadows' leverage points.",
+  "keywords": ["pi-package", "pi", "coding-agent", "budget", "governor", "agents"],
+  "author": "Roberto García-Patrón",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RobertoGPAI/pi-budget-governor.git"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
